@@ -1,1 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#478CBF" />
+      <stop offset="50%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+  </defs>
 
+  <rect width="800" height="180" rx="10" fill="url(#sky)" stroke="#30363d" stroke-width="1.5" />
+
+  <circle cx="24" cy="24" r="5" fill="#3fb950">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="38" y="28" fill="#8b949e" font-family="monospace" font-size="12" font-weight="bold">GODOT_ENGINE // 60 FPS</text>
+  <text x="776" y="28" fill="#58a6ff" font-family="monospace" font-size="12" text-anchor="end">LENIN.DEV [RUN_LOOP]</text>
+
+  <line x1="0" y1="145" x2="800" y2="145" stroke="url(#neon)" stroke-width="2.5" />
+  <g stroke="#21262d" stroke-width="1.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-40 0" dur="0.4s" repeatCount="indefinite" />
+    <line x1="0" y1="145" x2="-20" y2="180" />
+    <line x1="40" y1="145" x2="20" y2="180" />
+    <line x1="80" y1="145" x2="60" y2="180" />
+    <line x1="120" y1="145" x2="100" y2="180" />
+    <line x1="160" y1="145" x2="140" y2="180" />
+    <line x1="200" y1="145" x2="180" y2="180" />
+    <line x1="240" y1="145" x2="220" y2="180" />
+    <line x1="280" y1="145" x2="260" y2="180" />
+    <line x1="320" y1="145" x2="300" y2="180" />
+    <line x1="360" y1="145" x2="340" y2="180" />
+    <line x1="400" y1="145" x2="380" y2="180" />
+    <line x1="440" y1="145" x2="420" y2="180" />
+    <line x1="480" y1="145" x2="460" y2="180" />
+    <line x1="520" y1="145" x2="500" y2="180" />
+    <line x1="560" y1="145" x2="540" y2="180" />
+    <line x1="600" y1="145" x2="580" y2="180" />
+    <line x1="640" y1="145" x2="620" y2="180" />
+    <line x1="680" y1="145" x2="660" y2="180" />
+    <line x1="720" y1="145" x2="700" y2="180" />
+    <line x1="760" y1="145" x2="740" y2="180" />
+    <line x1="800" y1="145" x2="780" y2="180" />
+    <line x1="840" y1="145" x2="820" y2="180" />
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 0; 0 -52; 0 0; 0 0" keyTimes="0; 0.35; 0.5; 0.65; 1" dur="2.4s" repeatCount="indefinite" />
+    <rect x="140" y="113" width="28" height="32" rx="6" fill="#478CBF" stroke="#79c0ff" stroke-width="1.5" />
+    <rect x="154" y="120" width="10" height="6" rx="2" fill="#ffffff" />
+    <circle cx="160" cy="123" r="2" fill="#0d1117" />
+    <rect x="145" y="138" width="6" height="7" rx="2" fill="#1f6feb" />
+    <rect x="157" y="138" width="6" height="7" rx="2" fill="#1f6feb" />
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="820 0" to="-50 0" dur="2.4s" repeatCount="indefinite" />
+    <polygon points="0,145 14,117 28,145" fill="#f85149" stroke="#ffa198" stroke-width="1.5" />
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="820 0" to="-50 0" dur="2.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.48;0.5;1" dur="2.4s" repeatCount="indefinite" />
+    <polygon points="14,68 24,78 14,88 4,78" fill="#3fb950" stroke="#7ee787" stroke-width="1.5" />
+  </g>
+</svg>
