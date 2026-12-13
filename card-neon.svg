@@ -1,1 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 235" width="1400" height="411">
+  <defs>
+    
+    <linearGradient id="cyberBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090712" />
+      <stop offset="50%" stop-color="#0d0b1a" />
+      <stop offset="100%" stop-color="#081210" />
+    </linearGradient>
 
+    
+    <linearGradient id="purpleGreenNeon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+
+    
+    <filter id="neonBloom" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="particleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="792" height="227" rx="12" />
+    </clipPath>
+  </defs>
+
+  
+  <rect x="4" y="4" width="792" height="227" rx="12" fill="url(#cyberBg)" />
+
+  <g clip-path="url(#cardClip)">
+    
+    <g stroke="#1e1b33" stroke-width="0.7" opacity="0.5">
+      <line x1="0" y1="55" x2="800" y2="55" />
+      <line x1="0" y1="110" x2="800" y2="110" />
+      <line x1="0" y1="165" x2="800" y2="165" />
+      <line x1="200" y1="0" x2="200" y2="235" />
+      <line x1="400" y1="0" x2="400" y2="235" />
+      <line x1="600" y1="0" x2="600" y2="235" />
+    </g>
+
+    
+    <g filter="url(#particleGlow)">
+      <circle cx="85" cy="215" r="2.2" fill="#4ade80">
+        <animate attributeName="cy" values="220;45" dur="4.4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.9;0" dur="4.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="290" cy="225" r="1.8" fill="#22c55e">
+        <animate attributeName="cy" values="225;60" dur="5.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.85;0" dur="5.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="545" cy="210" r="2.5" fill="#4ade80">
+        <animate attributeName="cy" values="215;35" dur="4.0s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;0" dur="4.0s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="715" cy="220" r="2" fill="#22c55e">
+        <animate attributeName="cy" values="220;50" dur="5.1s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.9;0" dur="5.1s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="170" cy="218" r="2.4" fill="#c084fc">
+        <animate attributeName="cy" values="220;40" dur="4.9s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.95;0" dur="4.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="435" cy="228" r="2" fill="#a855f7">
+        <animate attributeName="cy" values="228;55" dur="4.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.85;0" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="640" cy="215" r="2.3" fill="#c084fc">
+        <animate attributeName="cy" values="215;30" dur="6.0s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.9;0" dur="6.0s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="765" cy="205" r="1.6" fill="#e879f9">
+        <animate attributeName="cy" values="210;65" dur="3.7s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.8;0" dur="3.7s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    
+    <circle cx="24" cy="22" r="4.5" fill="#a855f7" filter="url(#particleGlow)" />
+    <circle cx="39" cy="22" r="4.5" fill="#c084fc" />
+    <circle cx="54" cy="22" r="4.5" fill="#22c55e" filter="url(#particleGlow)" />
+    <text x="74" y="26" fill="#a78bfa" font-family="monospace" font-size="11.5" font-weight="bold">lenin@duoc-uc:~/src/profile.py</text>
+    <text x="774" y="26" fill="#4ade80" font-family="monospace" font-size="11" text-anchor="end">Python 3.12 // UTF-8</text>
+    <line x1="16" y1="36" x2="784" y2="36" stroke="url(#purpleGreenNeon)" stroke-width="1" opacity="0.45" />
+
+    
+    <g fill="#4c1d95" font-family="monospace" font-size="11.5" text-anchor="end">
+      <text x="34" y="58">1</text>
+      <text x="34" y="76">2</text>
+      <text x="34" y="94">3</text>
+      <text x="34" y="112">4</text>
+      <text x="34" y="130">5</text>
+      <text x="34" y="148">6</text>
+      <text x="34" y="166">7</text>
+    </g>
+    <line x1="42" y1="44" x2="42" y2="173" stroke="#2e1065" stroke-width="1" />
+
+    
+    <text x="52" y="58" font-family="monospace" font-size="12.5">
+      <tspan fill="#e879f9">@dataclass</tspan>
+    </text>
+
+    <text x="52" y="76" font-family="monospace" font-size="12.5">
+      <tspan fill="#c084fc" font-weight="bold">class</tspan>
+      <tspan fill="#4ade80" font-weight="bold"> Developer</tspan>
+      <tspan fill="#e2e8f0">:</tspan>
+    </text>
+
+    <text x="72" y="94" font-family="monospace" font-size="12">
+      <tspan fill="#cbd5e1">nombre: </tspan>
+      <tspan fill="#c084fc">str</tspan>
+      <tspan fill="#94a3b8"> = </tspan>
+      <tspan fill="#4ade80">"Lenin Tapia"</tspan>
+    </text>
+
+    <text x="72" y="112" font-family="monospace" font-size="12">
+      <tspan fill="#cbd5e1">institucion: </tspan>
+      <tspan fill="#c084fc">str</tspan>
+      <tspan fill="#94a3b8"> = </tspan>
+      <tspan fill="#4ade80">"Ingeniería en Informática @ Duoc UC"</tspan>
+    </text>
+
+    <text x="72" y="130" font-family="monospace" font-size="12">
+      <tspan fill="#cbd5e1">core: </tspan>
+      <tspan fill="#c084fc">list</tspan>
+      <tspan fill="#94a3b8">[</tspan>
+      <tspan fill="#c084fc">str</tspan>
+      <tspan fill="#94a3b8">] = [</tspan>
+      <tspan fill="#4ade80">"Backend"</tspan>
+      <tspan fill="#94a3b8">, </tspan>
+      <tspan fill="#4ade80">"POO"</tspan>
+      <tspan fill="#94a3b8">, </tspan>
+      <tspan fill="#4ade80">"SQL"</tspan>
+      <tspan fill="#94a3b8">, </tspan>
+      <tspan fill="#4ade80">"Godot Engine"</tspan>
+      <tspan fill="#94a3b8">]</tspan>
+    </text>
+
+    <text x="52" y="148" font-family="monospace" font-size="12">
+      <tspan fill="#c084fc" font-weight="bold">if</tspan>
+      <tspan fill="#cbd5e1"> __name__ == </tspan>
+      <tspan fill="#4ade80">"__main__"</tspan>
+      <tspan fill="#e2e8f0">:</tspan>
+    </text>
+
+    <text x="72" y="166" font-family="monospace" font-size="12">
+      <tspan fill="#cbd5e1">dev = </tspan>
+      <tspan fill="#4ade80">Developer</tspan>
+      <tspan fill="#e2e8f0">(); </tspan>
+      <tspan fill="#c084fc" font-weight="bold">print</tspan>
+      <tspan fill="#e2e8f0">(</tspan>
+      <tspan fill="#e879f9">f</tspan>
+      <tspan fill="#4ade80">"Hola, soy {dev.nombre} // Ready for production"</tspan>
+      <tspan fill="#e2e8f0">)</tspan>
+    </text>
+
+    
+    <rect x="16" y="180" width="768" height="38" rx="6" fill="#06040c" stroke="#2e1065" stroke-width="1" />
+    <text x="28" y="204" fill="#4ade80" font-family="monospace" font-size="14" font-weight="bold" filter="url(#neonBloom)">&gt;&gt;&gt;</text>
+    <text x="62" y="204" fill="#ffffff" font-family="monospace" font-size="14" font-weight="bold">Hola, soy </text>
+    <text x="148" y="204" fill="#c084fc" font-family="monospace" font-size="14" font-weight="bold" filter="url(#neonBloom)">Lenin Tapia</text>
+    <text x="246" y="204" fill="#4ade80" font-family="monospace" font-size="13"> // Ready for production</text>
+    
+    <rect x="444" y="191" width="9" height="16" fill="#22c55e" filter="url(#neonBloom)">
+      <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <rect x="4" y="4" width="792" height="227" rx="12" fill="none" stroke="url(#purpleGreenNeon)" stroke-width="2.2" filter="url(#neonBloom)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.6s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <path d="M 4 24 L 4 16 Q 4 4 16 4 L 30 4" fill="none" stroke="#c084fc" stroke-width="3.2" filter="url(#particleGlow)" />
+  <path d="M 770 4 L 784 4 Q 796 4 796 16 L 796 24" fill="none" stroke="#4ade80" stroke-width="3.2" filter="url(#particleGlow)" />
+  <path d="M 4 211 L 4 219 Q 4 231 16 231 L 30 231" fill="none" stroke="#4ade80" stroke-width="3.2" filter="url(#particleGlow)" />
+  <path d="M 770 231 L 784 231 Q 796 231 796 219 L 796 211" fill="none" stroke="#c084fc" stroke-width="3.2" filter="url(#particleGlow)" />
+</svg>
