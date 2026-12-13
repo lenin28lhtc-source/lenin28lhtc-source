@@ -138,4 +138,20 @@
     <circle cx="154" cy="68" r="18" fill="none" stroke="#3fb950" stroke-width="2">
       <animate attributeName="r" values="6;24" dur="2.4s" repeatCount="indefinite" />
     </circle>
-    
+    <text x="154" y="48" fill="#7ee787" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">+100</text>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="820 0" to="-50 0" dur="2.4s" repeatCount="indefinite" />
+    <polygon points="0,152 14,122 28,152" fill="#f85149" stroke="#ffa198" stroke-width="1.5" />
+    <polygon points="7,152 14,134 21,152" fill="#ff7b72" opacity="0.6" />
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="820 0" to="-50 0" dur="2.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.77;0.79;1" dur="2.4s" repeatCount="indefinite" />
+    <circle cx="14" cy="68" r="18" fill="url(#gemGlow)" />
+    <polygon points="14,58 24,68 14,78 4,68" fill="#3fb950" stroke="#aff5b4" stroke-width="1.5" />
+    <polygon points="14,62 19,68 14,74 9,68" fill="#ffffff" opacity="0.5" />
+  </g>
+</svg>
