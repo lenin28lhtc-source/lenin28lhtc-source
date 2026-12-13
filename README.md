@@ -1,3 +1,5 @@
+![Godot Runner Banner](./banner-godot.svg)
+
 ### Hola, soy Lenin 👋
 
 Estudiante de Ingeniería en Informática en Duoc UC. Me enfoco en desarrollo backend, programación orientada a objetos, bases de datos y desarrollo de videojuegos.
